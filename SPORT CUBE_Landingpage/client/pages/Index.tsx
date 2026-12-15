@@ -70,7 +70,7 @@ const faqs = [
   },
   {
     question: "Wann eröffnet der SPORT CUBE?",
-    answer: <>Der SPORT CUBE wird voraussichtlich im Januar 2027 eröffnen.</>,
+    answer: <>Der SPORT CUBE wird voraussichtlich im Frühjahr 2027 eröffnen.</>,
   },
   {
     question: "Wie kann ich den Baufortschritt verfolgen?",
